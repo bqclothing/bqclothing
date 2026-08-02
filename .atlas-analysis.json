@@ -1,0 +1,71 @@
+{
+  "projectType": "saas",
+  "projectName": "BQ Clothing",
+  "projectDescription": "BQ Clothing is an online fashion brand offering curated apparel collections, easy ordering, and seamless delivery for style-conscious shoppers.",
+  "theme": "willow",
+  "primaryColor": "#1be49c",
+  "lightColor": "#0c8c5c",
+  "darkColor": "#0c0c0c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Shopping Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "browsing-collections",
+              "sizing-guide"
+            ]
+          },
+          {
+            "group": "Orders",
+            "pages": [
+              "orders/placing-an-order",
+              "orders/payment-methods",
+              "orders/order-tracking",
+              "orders/cancellations"
+            ]
+          },
+          {
+            "group": "Shipping & Returns",
+            "pages": [
+              "shipping/shipping-options",
+              "shipping/international-shipping",
+              "returns/return-policy",
+              "returns/exchange-process"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account/creating-an-account",
+              "account/managing-your-profile",
+              "account/wishlist",
+              "account/loyalty-rewards"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/contact-support"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Curated apparel collections for men and women",
+    "Detailed size guides and fit recommendations",
+    "Multiple secure payment methods",
+    "Real-time order tracking",
+    "Easy returns and exchanges",
+    "Loyalty rewards program",
+    "International shipping",
+    "Wishlist and saved items"
+  ],
+  "publicApiSurface": []
+}
